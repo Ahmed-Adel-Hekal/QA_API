@@ -9,6 +9,7 @@ This project is an AI-powered Question Answering API where users can:
 - **Log all Q&A interactions** for analytics.
 
 **Main Components**:
+```
 backend/
 │── init.py # App factory, DB init, JWT config
 │── models/ # SQLAlchemy models (User, AskLog)
@@ -17,7 +18,7 @@ backend/
 vector_store/ # Per-user FAISS indexes & metadata
 run.py # Entry point for running the app
 
-
+```
 ---
 
 ## 2. Setup Instructions
